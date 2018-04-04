@@ -1,20 +1,25 @@
-<img src="http://bliss.net.au/img/Coaching-logo.png">    
-## The Coaching ExcelleRater   
-***
+<p align="center"><img src="http://bliss.net.au/img/Coaching-logo.png"></p>    
+<h3>The Coaching ExcelleRater</h3>   
+<hr>
 
 - [[Home]] 
 - [[Team and title Details]]
 - **Project Plan >>**
-   * [[Executive Summary]]
-   * [[Problem]]
-   * [[Initial architecture]]
-   * [[Scope, initial requirements]]
+   * [[Introduction]]
+   * [[Terms of Reference]]
+   * [[Establishment]]
+   * [[Activities, Deliverables and Capital Resources]]
+   * [[Resources]]
+   * [[Risks]]
+   * [[Schedule]]
+   * [[Budget]]
+   * [[References]]
 ***
 - [[File Listing & Descriptions]]
 - **Platform Models**
    * [[Technology Stack Diagram]]
    * [[MVC (Model View Controller) Diagram]]
-   * [[Database Schema Diagram]]
+   * [[Database Entity Relationship Diagram]]
 - **Software Models**
    * [[Wire Frame diagrams]]
 - **Developer Tools**
