@@ -1,5 +1,5 @@
 <p align="center"><img src="http://bliss.net.au/img/Coaching-logo.png"></p>    
-<h3>The Coaching ExcelleRater</h3>   
+<h2 align="center">The Coaching ExcelleRater</h2>   
 <hr>
 
 - [[Home]] 
