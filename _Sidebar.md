@@ -1,6 +1,6 @@
 <img src="http://bliss.net.au/img/Coaching-logo.png">    
-The Coaching ExcelleRater
-===============
+## The Coaching ExcelleRater   
+***
 
 - [[Home]] 
 - [[Team and title Details]]
