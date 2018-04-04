@@ -16,12 +16,12 @@
    * [[References]]
 ***
 - [[File Listing & Descriptions]]
-- **Platform Models**
+- **Platform Models >>**
    * [[Technology Stack Diagram]]
    * [[MVC (Model View Controller) Diagram]]
    * [[Database Entity Relationship Diagram]]
-- **Software Models**
+- **Software Models >>**
    * [[Wire Frame diagrams]]
-- **Developer Tools**
+- **Developer Tools >>**
    * [[Setting up a LAMP Stack for Development]]
    * [[Setting up the Database in MySQL]]
