@@ -1,4 +1,4 @@
-The "Coaching Excellerator" is a web application which will help sport coaches test and analyze the decision making of their players in a variety of scenarios.
+The "Coaching Excellerater" is a web application which will help sport coaches test and analyze the decision making of their players in a variety of scenarios.
 
 Teams can be formed in which there will be coaches and players.  A video can be uploaded and played video the service.  Uploaded videos can be marked as public - view able by anyone, or private - view able by those in a team.  
 
