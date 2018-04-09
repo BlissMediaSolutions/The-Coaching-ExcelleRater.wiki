@@ -12,7 +12,7 @@ The Team Members for this project are as follows;
 * Andrew Davis
 * Jackson Zaloumis
 * Luke Badawy
-* Wendy Tran
+* Wendy Phan
 * Danielle Walker
 * Deven Naidoo
 
