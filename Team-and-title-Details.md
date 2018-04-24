@@ -9,7 +9,6 @@ Coaches can then view metrics on the videos to assess the decisions of players a
 As a web application, all metadata will be maintained within a database on a web server alongside the uploaded videos.  Client usage of the application will require an active internet connection, a modern web browser in order to connect to the server.  
 
 The Team Members for this project are as follows;
-* Andrew Davis
 * Jackson Zaloumis
 * Luke Badawy
 * Wendy Phan
