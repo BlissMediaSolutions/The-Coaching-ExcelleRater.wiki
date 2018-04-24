@@ -1,4 +1,4 @@
-<p align="center"><img src="http://bliss.net.au/img/Coaching-logo.png"></p>    
+ <p align="center"><img src="http://bliss.net.au/img/Coaching-logo.png"></p>    
 <h2 align="center">The Coaching ExcelleRater</h2>   
 <hr>
 
@@ -15,11 +15,11 @@
    * [[Budget]]
    * [[References]]
 - **Software Requirements Specification >>**
-   * [[Introduction]]
+   * [[Introduction (SRS)]]
    * [[Overall Description]]
    * [[System Architecture]]
    * [[Interface Requirements]]
-   * [[References]]
+   * [[References (SRS)]]
 ***
 - [[File Listing & Descriptions]]
 - **Platform Models >>**
