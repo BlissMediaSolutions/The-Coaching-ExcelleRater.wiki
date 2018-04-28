@@ -201,13 +201,13 @@ While web based access to the prototype platform conclude at the end of the year
 Below is a list of technologies or Languages which different team members require training in;
 
 **Platforms**
-- Github (Git) : Devon
+- Github (Git) : Deven
 - VMWare (Virtualization) : Wendy, Jackson
 
 **Programming Exp.**
-- AJAX (JSON) : Jackson, Wendy, Devon
-- ORM (Object Relational Modelling) : Jackson, Wendy, Devon
-- React : Danielle, Wendy, Devon.
+- AJAX (JSON) : Jackson, Wendy, Deven
+- ORM (Object Relational Modelling) : Jackson, Wendy, Deven
+- React : Danielle, Wendy, Deven.
 
 
 
