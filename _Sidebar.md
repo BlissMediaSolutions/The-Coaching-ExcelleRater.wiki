@@ -11,6 +11,7 @@
    * [[Activities, Deliverables and Capital Resources]]
    * [[Resources]]
    * [[Risks]]
+   * [[Security]]
    * [[Schedule]]
    * [[Budget]]
    * [[References]]
