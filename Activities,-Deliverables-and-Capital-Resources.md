@@ -1,4 +1,4 @@
-### Deliverables
+### 4.1 Deliverables
 ****Deliverable:** Login Page/Home Page**
 - Users are able to log in and view the solutions home page.
 
@@ -29,7 +29,7 @@ athlete
 **Find Similar Video Button**
 - A Button on the video page that allows users to open a related video based off similar tags
 
-### Activities and Tasks
+### 4.2 Activities and Tasks
 For this project the team will be using a SCRUM approach to development. Our scrum process will be based around sprints in 3 weeks of length. At the end of each sprint, a new deliverable should be shown to the client. 
 
 **Activity: User Personas - Epics - Stories;** create user personas for the different type of users that will be using the solution. From the User personas then derive an user epic, an epic must meet the requirements of a goal from the persona. The epic is then broken down into user stories which is a smaller requirement from an epic.
