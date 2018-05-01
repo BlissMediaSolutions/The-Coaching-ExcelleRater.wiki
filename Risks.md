@@ -21,3 +21,7 @@ Table. Risks associated with this project.
 | 4 | Cannot access to NeCTAR.| Low| High| NA| Switch to another option. (i.e. AWS)|
 | **Client Risk** |
 | 1 | The client changes his mind from creating a webpage into a mobile application| Low | Medium| Validation and Verification after change is completed.| If it easy to change. Some members will handle this requirement with the adjustment on the time.|
+| 2 | Impossible requirement| Medium | Low | NA | Give evidence showing the client that his idea is impossible for the whole team. Having a conversation with the client to create another idea which makes it possible.|
+| 2 | The client does not know what they actual requirement.| Medium | Medium | NA | Giving the suggestion ideas which specify/ clarify the requirement.|
+| **PeopleRisk** |
+| 1 | Complexity of the technology.| Medium | Low | Observing the behavior of user. Give the direction as easy as possible.| Redo, make the code in the simplest way(struction) to minimize the errors.|
