@@ -11,5 +11,5 @@ Table. Risks associated with this project.
 |  **Rank** | **Name / description** | **Occurrence Probability (H/M/L)** | **Severity(H/M/L)** | **Mitigation Strategy** | **Contingency** |
 | --- | --- | --- | --- | --- | --- |
 | **Scheduling Risk** |
-| 1 | Lack of member
-: a team member cannot cover the required section owing to unexpected situation)| Aware of the need for such a product within the sporting community, due to issues with products currently on offer. | Have to be satisfied that the project is viable, and that it is progressing well, or they could potentially kill the whole project and ease funding the development team. | Will be aware of the positive impact the project has on the sports community, even if it does not directly benefit them. | Unknown |
+| 1 | Lack of member: a team member cannot cover the required section owing to unexpected situation)| Low | Medium| 
+Keeping track the project carefully basing on the planned schedule. Having at least two mem bers for a section.|The partner working will cover the essential part, others will help cover the rest if necessary.|
