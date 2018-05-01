@@ -1,2 +1,2 @@
 Account Signup Page:
-<img src="https://drive.google.com/open?id=11aXhO3KnO7D8i3XR8MdAr0GmHrb4RhNL">
+<img src="https://user-images.githubusercontent.com/26287103/39486205-b04924fa-4dbe-11e8-8324-0a981e7434ec.PNG">
