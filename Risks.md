@@ -11,5 +11,4 @@ Table. Risks associated with this project.
 |  **Rank** | **Name / description** | **Occurrence Probability (H/M/L)** | **Severity(H/M/L)** | **Mitigation Strategy** | **Contingency** |
 | --- | --- | --- | --- | --- | --- |
 | **Scheduling Risk** |
-| 1 | Lack of member: a team member cannot cover the required section owing to unexpected situation)| Low | Medium| 
-Keeping track the project carefully basing on the planned schedule. Having at least two mem bers for a section.|The partner working will cover the essential part, others will help cover the rest if necessary.|
+| 1 | Lack of member: a team member cannot cover the required section owing to unexpected situation)| Low | Medium|Keeping track the project carefully basing on the planned schedule. Having at least two mem bers for a section.|The partner working will cover the essential part, others will help cover the rest if necessary.|
