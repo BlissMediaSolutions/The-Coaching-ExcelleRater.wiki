@@ -15,3 +15,10 @@ Table. Risks associated with this project.
 | 2 | Lack of good estimation in projects| Medium | Medium|Keeping track of the running time of tasks (especially the essential tasks).|In form the client for the project length for the new decision.|
 | 2 | Unfinished product when the deadline comes.| Low | High |Dividing the long process into smaller parts, making a gantt chart.|Announce the client about the issue, ask them for extending the deadline period.|
 | 2 | Lack of enough skill: database | Low | Low | Following a checklist for every step. Each member need to do the research to get at least familiar with database.|Give other member some sections to cover if work becomes overloaded.|
+| **Technical Risk** |
+| 4 | The project cannot run properly. (because of logic errors, the platform does not suitable)| High | High | 
+Applying unit testing for each section. Carefully list all the requirement for.| Change the content in the project to make it suitable. Change the whole process (in the worst situation).|
+| 4 | Amazon cancels their free tier.| Medium| High| NA| Switch to another Cloud VPS (i.e. Digital Ocean).|
+| 4 | Cannot access to NeCTAR.| Low| High| NA| Switch to another option. (i.e. AWS)|
+| **Client Risk** |
+| 1 | The client changes his mind from creating a webpage into a mobile application| Low | Medium| Validation and Verification after change is completed.| If it easy to change. Some members will handle this requirement with the adjustment on the time.|
