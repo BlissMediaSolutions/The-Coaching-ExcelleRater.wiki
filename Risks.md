@@ -1,0 +1,13 @@
+The sources of risk are identified as below in order to not only prevent it but also find suitable solution to overcome in case it occurs.
+The risks are ranked as follow:
+0: No problem
+1: Cosmetic problem only: Need not be fixed unless extra time available
+2: Minor problem: Low priority fix
+3: Major problem: Important to fix, priority should be given to fixing problem
+4: Usability Catastrophe: Must fix before releasing product
+ 
+Table. Risks associated with this project.
+
+|  **Rank** | **Name / description** | **Occurrence Probability (H/M/L)** | **Severity(H/M/L)** | **Mitigation Strategy** | **Contingency** |
+| --- | --- | --- | --- | --- | --- |
+| **Scheduling Risk** | 
