@@ -1,2 +1,2 @@
 Account Signup Page:
-![Account sign up](https://drive.google.com/open?id=11aXhO3KnO7D8i3XR8MdAr0GmHrb4RhNL)
+![Account sign up](https://drive.google.com/open?id=1iks8tPo3DqyylRly1MbzLIH3VJ4zJXs1)
