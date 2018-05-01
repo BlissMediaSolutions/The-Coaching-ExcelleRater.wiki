@@ -12,3 +12,4 @@ Table. Risks associated with this project.
 | --- | --- | --- | --- | --- | --- |
 | **Scheduling Risk** |
 | 1 | Lack of member: a team member cannot cover the required section owing to unexpected situation)| Low | Medium|Keeping track the project carefully basing on the planned schedule. Having at least two mem bers for a section.|The partner working will cover the essential part, others will help cover the rest if necessary.|
+| 2 | Lack of good estimation in projects| Medium | Medium|Keeping track of the running time of tasks (especially the essential tasks).|In form the client for the project length for the new decision.|
