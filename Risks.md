@@ -10,4 +10,4 @@ Table. Risks associated with this project.
 
 |  **Rank** | **Name / description** | **Occurrence Probability (H/M/L)** | **Severity(H/M/L)** | **Mitigation Strategy** | **Contingency** |
 | --- | --- | --- | --- | --- | --- |
-| **Scheduling Risk** | ||||||
+| **Scheduling Risk** |||
