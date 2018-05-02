@@ -19,7 +19,7 @@ At the end of a sprint, the team conducts a sprint review during which the team 
 
 This feedback loop within Scrum software development may result in changes to the freshly delivered functionality, but it may just as likely result in revising or adding items to the product backlog.
 
-< Insert Image Here >
+[[/resources/scrum-methodology.png]]
 
 ### Quality Management  
 As well as the aspects of the developed system that are obvious to end-users, the internal code-quality and maintainability will be highly-crucial aspects of this project’s quality.  Care must therefore be taken as the core architecture is written, so that it is easy for future developers to understand the code and make the changes that need to be made, and the code/product which is developed is scalable as the user base for the system increases.
@@ -36,7 +36,7 @@ An important way of ensuring the quality of the project is by having a strong �
 
 These points have been developed after consulting the ISO 25010 Quality Model, a diagram of which is shown below. The characteristics and sub-characteristics within this Quality Model will continue to be consulted throughout the project.
 
-< Insert Image Here >
+[[/resources/software-quality.jpg]]
 
 ### Development Guidelines (Git)
 Developers should be committing as often as possible. Commits can act as a way to backtrack through work when errors occur. The more often you commit, the easier it is to revert to functional code. When you have completed a piece of work, a commit should be made. Commits should be made as often as possible, but refrain from committing incomplete work. Try and break down the overall task into smaller goals, use those goals as each as a portion of work commit.
@@ -44,7 +44,7 @@ Developers should be committing as often as possible. Commits can act as a way t
 Good commit messages provide a summary of the changes. A commit message should explain what was added, what was changed, and why it was done. It is generally accepted to use imperative present tense when writing commit messages but this is unnecessary; As long as commit messages remain consistent this is not an issue.
 
 _Suggestion: Using keywords such as “adds” and “changes” at the beginning of a commit._
-< Insert Image Here >
+[[/resources/git-branches.png]]
 
 The master branch should be accepted as the completed product branch. A separate branch should be used for the development of the software, only being pulled into the master when the software is in a completed, shippable state. All new branches should be made from the “develop” branch, where new tasks can be attempted and implemented.
 
