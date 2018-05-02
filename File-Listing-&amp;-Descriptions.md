@@ -1,4 +1,4 @@
-Below is a listing of files used in the platform.
+Below is a listing of files used in the platform.    
 _Note: this listing doesn't include React source files etc, and only includes files we developed for the platform_
 
 * .gitignore   
