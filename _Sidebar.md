@@ -29,6 +29,7 @@
    * [[Database Entity Relationship Diagram]]
 - **Software Models >>**
    * [[Wire Frame diagrams]]
+   * [[Screen Designs]]
 - **Developer Tools >>**
    * [[Setting up a LAMP Stack for Development]]
    * [[Setting up the Database in MySQL]]
