@@ -10,6 +10,6 @@ In our approach here, we’ll be setting up a LAMP Stack VM running Debian 8 “
 ![linux](https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater/blob/master/others/linux.jpg)
 
 _**Notes:**_
- Either VMWare or Oracle VirtualBox can be used – these instructions are written from the point of view of using VMware Workstation, on a Windows PC.
- Screen images may slightly differ – as these are from VMWare Workstation 12.5
- Some AntiVirus software for Microsoft Windows come with their own LAN driver, and can cause issues with the Virtual Machine not getting an IP Address – this scenario is not covered here, but generally try the VM Network Adapter with different types of connections (i.e: Bridged / Nat) until the Virtual Machine receives one.
+Either VMWare or Oracle VirtualBox can be used – these instructions are written from the point of view of using VMware Workstation, on a Windows PC.
+Screen images may slightly differ – as these are from VMWare Workstation 12.5
+Some AntiVirus software for Microsoft Windows come with their own LAN driver, and can cause issues with the Virtual Machine not getting an IP Address – this scenario is not covered here, but generally try the VM Network Adapter with different types of connections (i.e: Bridged / Nat) until the Virtual Machine receives one.
