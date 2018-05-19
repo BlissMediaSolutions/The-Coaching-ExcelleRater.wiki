@@ -21,4 +21,5 @@ _**Additional Tools required:**_
 * A Text Editor for Coding. In these instructions here, we’ll be using [Atom](https://atom.io/)
 
 1. Log into Swinburne ELMS, download and install VMWare Workstation 14 (& input your serial key)
+![](https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater/blob/master/others/SettingLamp/1.PNG)
 2. Download the TurnKey Linux LAMP Stack VM from here (download the 392MB VM file, which has an .ova file extension): https://www.turnkeylinux.org/lampstack (file name: turnkey-lamp-14.2-jessie-amd64.ova)
