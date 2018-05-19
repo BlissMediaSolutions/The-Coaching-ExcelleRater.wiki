@@ -16,6 +16,6 @@ _**Notes:**_
 * Some AntiVirus software for Microsoft Windows come with their own LAN driver, and can cause issues with the Virtual Machine not getting an IP Address – this scenario is not covered here, but generally try the VM Network Adapter with different types of connections (i.e: Bridged / Nat) until the Virtual Machine receives one.
 
 _**Additional Tools required:**_
-* An SSH/Telnet Client. In these instructions here, we’ll be using PuTTY
-* An SFTP/FTP Client. In these instructions here, we’ll be using WinSCP
-* A Text Editor for Coding. In these instructions here, we’ll be using Atom
+* An SSH/Telnet Client. In these instructions here, we’ll be using [PuTTY](https://www.putty.org/)
+* An SFTP/FTP Client. In these instructions here, we’ll be using [WinSCP](https://winscp.net/eng/index.php)
+* A Text Editor for Coding. In these instructions here, we’ll be using [Atom](https://atom.io/)
