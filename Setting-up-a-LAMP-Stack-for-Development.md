@@ -14,3 +14,8 @@ _**Notes:**_
 * Either VMWare or Oracle VirtualBox can be used – these instructions are written from the point of view of using VMware Workstation, on a Windows PC.
 * Screen images may slightly differ – as these are from VMWare Workstation 12.5
 * Some AntiVirus software for Microsoft Windows come with their own LAN driver, and can cause issues with the Virtual Machine not getting an IP Address – this scenario is not covered here, but generally try the VM Network Adapter with different types of connections (i.e: Bridged / Nat) until the Virtual Machine receives one.
+
+_**Additional Tools required:**_
+* An SSH/Telnet Client. In these instructions here, we’ll be using PuTTY
+* An SFTP/FTP Client. In these instructions here, we’ll be using WinSCP
+* A Text Editor for Coding. In these instructions here, we’ll be using Atom
