@@ -1,4 +1,5 @@
 _**Introduction:**_
+
 A Virtual Machine (VM) is an emulation of a computer system. Virtual machines are based
 on computer architectures and provide the functionality of a physical computer, but within
 an emulator.
