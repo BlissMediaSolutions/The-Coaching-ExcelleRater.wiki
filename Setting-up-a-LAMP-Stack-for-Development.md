@@ -20,5 +20,5 @@ _**Additional Tools required:**_
 * An SFTP/FTP Client. In these instructions here, we’ll be using [WinSCP](https://winscp.net/eng/index.php)
 * A Text Editor for Coding. In these instructions here, we’ll be using [Atom](https://atom.io/)
 
-Log into Swinburne ELMS, download and install VMWare Workstation 14 (& input your serial key)
-Download the TurnKey Linux LAMP Stack VM from here (download the 392MB VM file, which has an .ova file extension): https://www.turnkeylinux.org/lampstack (file name: turnkey-lamp-14.2-jessie-amd64.ova)
+1. Log into Swinburne ELMS, download and install VMWare Workstation 14 (& input your serial key)
+2. Download the TurnKey Linux LAMP Stack VM from here (download the 392MB VM file, which has an .ova file extension): https://www.turnkeylinux.org/lampstack (file name: turnkey-lamp-14.2-jessie-amd64.ova)
