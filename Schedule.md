@@ -25,7 +25,7 @@ the high risk//high value items are delivered in the first sprints.
 
 Deliverables for each Sprint must be delivered as complete (implemented and tested) to be able to show the client at the end of each Sprint. If a feature is not completed by the end of a Sprint, it is a high priority item of the next sprint.
 
-### Iteration 1 <Database Set Up, Login, Account Creation, and Home Page>
+### Iteration 1 <Database Set Up, Login, and Home Page>
     
 
 Issues to be resolved before phase:
@@ -39,56 +39,46 @@ Issues to be resolved before phase:
 1.  Database Design and Creation
     - ERD Diagram & Schema design
     - SQL Script generation
-    
-
-2. User Account Creation
-    -  Users to be able to create their team account
-	-  Users must have different roles (Admin, Coach, Player) which will limit their access to different functionality
-    
-
 5.  Login Page
-	 - Users can enter in credentials
+    - Users can enter in credentials
     - Correct credentials allows users access to the system
     - Takes Users to homepage
-    
-
 7.  Home Page
     - Landing page of Coach Excellerator
+9.  Design of Home & Login Pages, Video Player & Wireframes
     
-
-9.  Design of Video and Decision Making Process Pages
-    -  Wireframes
+   
+  ### Iteration 2 & 3 < Create Coaching Video Workflow>
     
-
-  ### Iteration 2 < Video and Decision Making Process>
-    
-
 **Deliverables For This Sprint**
 
-1.  Video Page and Processes
-    - Search and Select a Video
-    - Add Timestamp of where to stop video
-    - Add Question to ask
-    -  Playback Video and Stop at appropriate time
-    - Ask User Question and Record Answer
-    - Continue Playing Video
+1.  Create Coaching Videos Workflow
+    - Coaches allocate multiple players who will undertake the workflow   
+    - Coaches can search & add multiple videos to the workflow   
+       - Coach can add a timestamp for stopping, for each video
+       - Coach selects whether each video will  fade to black, blackout, or show frame at timestamp
+       - Coach can select an area on screen & assign a score to it (3,2,1) - for each video.
+       - Coach can give a reasoning to explain why the 3 point score would be best play, for each video.  
+       - Coach can define what speed each individual video in the workflow will be played at.
+    - Coach can save & publish the workflow
+
+
+    
     
 
-  ### Iteration 3 < Video Upload and Admin Page>
+  ### Iteration 4 < Create Player/User Video Workflow>
     
-
 **Deliverables For This Sprint**
 
-1.  Admin Page and Abilities
-    - Create Roles for each user within organisation that limits feature 		      accessibility
-    - Only visible to users with admin rights
-    -  Create accounts and assign role (Admin, Coach, and Player)
-    - Delete accounts
-    
-3.  Upload Video Page
-    - Be able to upload a video and have it stored in DB.
-     -  Apply tags to video to classify it
-    - Choose to upload as public or private
+3.  Create Player/User Video Workflow
+    - User selects a workflow assigned to them (they may have multiple workflows assigned)
+      -  Workflow will consist of multiple videos
+      - Each video plays at default 1.5x rate - or rate defined by Coach during workflow creation.
+      - Video either fades to black, blacks out, or stays on screen - as defined by coach during workflow creation.
+      - Video stops at time point defined by coach, or plays thru to end.
+      - The coaches question in relation to the video is displayed on screen
+      - The user selects/clicks 3 places on the video to define the next play move.  Click positions & point allocation (based on positions marked) are recorded.
+
     
 
 ###  Iteration 4 <Review - Coach and Player>
