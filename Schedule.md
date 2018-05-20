@@ -37,7 +37,8 @@ Issues to be resolved before phase:
 **Deliverables For This Sprint:**
 
 1.  Database Design and Creation
-    - ERD Diagram
+    - ERD Diagram & Schema design
+    - SQL Script generation
     
 
 2. User Account Creation
