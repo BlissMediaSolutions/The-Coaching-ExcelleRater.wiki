@@ -6,9 +6,8 @@ One of the most common types of basic Web Servers is a LAMP Stack. LAMP is an ac
 
 In our approach here, we’ll be setting up a LAMP Stack VM running Debian 8 “Jessie” as the Operating System, Apache HTTP Server to serve web pages, MySQL as our database, and PHP as the Server side scripting language. While we’ll be using a base LAMP Stack VM from Turnkey Linux, we’ll also then be installing additional tools & languages which don’t come pre-packaged within the stock VM.
 
-[resources/lamp_stack.png]
-![lamp tack](https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater/blob/master/others/lamp_stack.jpg)
-![linux](https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater/blob/master/others/linux.jpg)
+![]([resources/lamp_stack.png])
+![]([resources/linux.png])
 
 _**Notes:**_
 
