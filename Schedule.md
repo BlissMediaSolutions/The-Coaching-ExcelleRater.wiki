@@ -78,53 +78,35 @@ Issues to be resolved before phase:
       - Video stops at time point defined by coach, or plays thru to end.
       - The coaches question in relation to the video is displayed on screen
       - The user selects/clicks 3 places on the video to define the next play move.  Click positions & point allocation (based on positions marked) are recorded.
-
+    - At the end of the workflow, Player is displayed analytics data of how many points they got on workflow (i.e: 6 out of 10), and a listing is given to show how many points were scored on each video.
     
-
-###  Iteration 4 <Review - Coach and Player>
-
+   
+###  Iteration 5 < Video Upload Page>
+   
 **Deliverables For This Sprint**
-
-1. Coach Review
-    
-	 - User with coach role can search and select an athlete within
-   organisation
-
+   
+1. Upload Video Page
+   - Coaches should be able to upload a video and have it stored on the Server.
+   - Categorise the video (for searching)
+   - Choose to upload as public or private
   
-
-	 - User can view players response to question
-
-    
-
-3.  Player Review
-	   - Players can select a question off list of previous questions asked to player
-    - Player can watch video again, and see the answer given
-    
-
-###  Iteration 5 < Multiple Video Playback and Find Similar Video>
-
+   
+###  Iteration 6 < Coaching Analytics>
+   
 **Deliverables For This Sprint:**
-
- -  Multiple Video Playback
-    -  Allow user to select up to 4 videos to play simultaneously
-    - Playback the number of videos selected by user
-    
-
- -  Find Similar Video
-   -  Button that links user to a similar video to one being played
-		 - Compare tags of current video to those in db
-		 - Return most appropriate
-		 - Play returned video
-
+   
+ -  Coach can access Analytical data generated from players undertaking workflows.
+ -  * Exact data to be displayed, still to be determined with client *
   
-
+  
+   
+***
   ## External Dependencies
-    
-
 To ensure that the project is able to deployed within a timely manner, having access to reliable servers, with enough storage is vital, as this will be where the videos are hosted. The ability to connect to the servers, using various methods, including SSH (Secure Shell) or Telnet, is also quite important for the maintenance of the servers, to ensure everything runs smoothly, or if tests need to be done on the machines. When developing the software solution, it is quite important that we receive the logo’s or colour schemes that the client wants, to allow the website’s progress to advance. Taking the availability of the stakeholders involved with the project is quite important, as regular meetings are needed, to ensure the development of the solution is on track, with the clients idea in mind.
 
   
 
+***
  ## Assumptions
     
 
@@ -132,25 +114,25 @@ To ensure that the project is able to deployed within a timely manner, having ac
 
 1.  Serving multiple access per day, 7 days a week
     
-2.  Has different roles (level) for different aims.
+2.  Has different roles (level) for different types of users.
     
 
-**Features for couches**
+**Features for coaches**
 
-1.  Allows couches to make decision.
+1.  Create Workflow to test players decisions
     
-2.  Has options to review the decision and edit/update.
+2.  Upload new videos for Workflows
     
-3.  View upto 4 videos per time.
+3.  Access analytical data from workflows undertaken by players
     
 
   
 
-**Features for athletics**
+**Features for players**
 
-1.  See the decision of different coaches.
+1.  Complete Workflows which had been created by their coaches
     
-2.  Send consideration/ requesting about decision made.
+2.  View analytical data on decisions, at the completion of a workflow.
     
 
   
@@ -176,53 +158,25 @@ Various assumptions have been made which are critical to a successful implementa
 
   
 
+***
  ## Project Timeline
     
-
-Sprint #1 16/04 - 06/05
-
--   Account Creation Page
+**Sprint #1: 16/04 - 06/05**
+- Login/Home Page
+- Database Creation  
+         
+**Sprint #2 & #3: 7/05 - 26/08**
+-   Coaching Video Workflow
     
--   Login/Home Page  
-      
-    
-
-Sprint #2 07/05 - 27/05
-
--   Video/Decision Making Process
-    
-
-  
-
 End of Semester 1 Presentation 14/05 or 21/05
+     
+**Sprint #4: 27/8 - 23/09 (includes Mid-Semester Break)**
+-   Player/User Video Workflow
 
-  
+**Sprint #5: 24/09 - 07/10**
+-   Video Upload Page
 
-Sprint #3 06/08 - 26/08
-
--   Video Upload
-    
--   Admin Page
-    
-
-  
-
-Sprint #4 27/08 - 23/09 (includes Mid-Semester Break)
-
--   Coach Review Page
-    
--   Player Review Page
-    
-
-  
-
-Sprint #5 24/09 - 07/10
-
--   Multiple Video Playback
-    
--   Find Similar Video
-    
-
-  
-
+**Sprint #6: 08/10 - 28/10**
+-   Coaching Analytics (Analytical data accessible to Coaches)
+     
 End of Semester 2 Presentation - Week of 15/10 or 22/10
