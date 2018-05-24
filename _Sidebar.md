@@ -1,4 +1,4 @@
- <p align="center"><img src="http://bliss.net.au/img/Coaching-logo.png"></p>    
+ <p align="center">[[/resources/logo.png]]</p>    
 <h2 align="center">The Coaching ExcelleRater</h2>   
 <hr>
 
@@ -32,4 +32,5 @@
    * [[Screen Designs]]
 - **Developer Tools >>**
    * [[Setting up a LAMP Stack for Development]]
-   * [[Setting up the Database in MySQL]]
+   * [[Installing PHPMyAdmin on a LAMP Stack]]
+   * [[Configuring Apache for a React front-end]]
