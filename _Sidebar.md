@@ -32,4 +32,5 @@
    * [[Screen Designs]]
 - **Developer Tools >>**
    * [[Setting up a LAMP Stack for Development]]
-   * [[Setting up the Database in MySQL]]
+   * [[Installing PHPMyAdmin on a LAMP Stack]]
+   * [[Configuring Apache for a React front-end]]
