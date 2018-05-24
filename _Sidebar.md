@@ -1,4 +1,4 @@
- <p align="center"><img src="http://bliss.net.au/img/Coaching-logo.png"></p>    
+ <p align="center">[[/resources/logo.png]]</p>    
 <h2 align="center">The Coaching ExcelleRater</h2>   
 <hr>
 
