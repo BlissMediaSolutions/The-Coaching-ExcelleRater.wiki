@@ -5,10 +5,24 @@
 ### Video/Decision Making Page:
 
 **Coach view**
-![](https://user-images.githubusercontent.com/26287103/39486386-489d0262-4dbf-11e8-9189-1d9aae8d4626.PNG)
+1. Coaches allocate multiple players who will undertake the workflow
+[[/resources/wireframe/Coach_video_workflow.PNG]]
+
+2. Coach adds each video to wireframe
+[[/resources/wireframe/Coach_adding_video.PNG]]
+
+3. Coach edits each video
+[[/resources/wireframe/Coach_edits_each_video.PNG]]
+
+4.Coach selects sharing video option
+[[/resources/wireframe/Coach_ video_sharing.PNG]]
 
 **Player view**
-![](https://user-images.githubusercontent.com/26287103/39486388-49162174-4dbf-11e8-8375-4be17a8c255d.PNG)
+1. User/Player selects a workflow assigned to them (they may have multiple workflows assigned); Workflow will consist of multiple videos.
+[[/resources/wireframe/Player_video_wireframe.PNG]]
 
-**Playe views the result**
-![](https://user-images.githubusercontent.com/26287103/39486387-48e82e9a-4dbf-11e8-9e91-7e63aa7e5180.PNG)
+2. Player follows workflow
+[[/resources/wireframe/Player_workflow_1.PNG]]
+
+3. Player views the final result
+[[/resources/wireframe/Player_result_workflow 1.PNG]]
