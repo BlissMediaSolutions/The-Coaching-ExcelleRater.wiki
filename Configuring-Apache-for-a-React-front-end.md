@@ -42,7 +42,7 @@ _**Important**_ - make sure you correctly indent the code as shown using _**‘t
     
 10. You should be ready to both test .htaccess rewrites are working, and that you can load the React App. Copy the React build from the Repo on your Hard Disk, to the _“/var/www”_ web root folder. If the .htaccess file isn’t part of the build folder in your Repo, you should be able to find it in the “public” folder of the Repo – so copy it from there, to the “/var/www” folder in the VM.
     
-     **Note** – the .htaccess file is typically a hidden file, and in the future your SFTP/FTP may not display it (as its hidden). That’s fine, as we know it’s there, and we can still modify via the nano editor via SSH.
+     **Note** – the .htaccess file is typically a hidden file, and in the future your SFTP/FTP may not display it (as its hidden). That’s fine, as we know it’s there, and we can still modify via the nano editor via SSH.    
 [[/resources/apache-react/image6.jpg]]
     
 11. Now we’ll test that Apache is being directed by the .htaccess file, by purposely adding incorrect information to it, which should force the web browser to a 500 error page.
