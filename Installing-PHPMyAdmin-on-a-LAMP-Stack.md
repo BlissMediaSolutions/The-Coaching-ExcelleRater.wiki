@@ -1,5 +1,5 @@
 1. First connect to your LAMP Stack VM with your favourite SSH client (we’re using PuTTY here)
-[/resources/phpmyadmin/image1.jpg]
+[[/resources/phpmyadmin/image1.jpg]]
    
 2. First we need to install an additional php library which phpmyadmin uses:   
 ```sudo apt-get install php7.0-mbstring```
@@ -21,7 +21,7 @@
     
 5. Now we’ll use our nano editor to configure apache so that it can find phpmyadmin correctly    
 ```sudo nano /etc/apache2/sites-available/000-default.conf```   
-[/resources/phpmyadmin/image1.jpg]
+[[/resources/phpmyadmin/image2.jpg]]
     
 6. At the end of the file add the following configuration:
    ```
@@ -32,13 +32,13 @@
         Require all granted    
    </Directory>    
    ```
-[/resources/phpmyadmin/image1.jpg]
+   [[/resources/phpmyadmin/image3.jpg]]
    
 7. Then save & quit nano with: Ctrl-X, and restart the apache service:    
 ```sudo service apache2 restart```   
     
 8. Now open your web browser, and for the URL type the IP of your VM followed by _‘/phpmyadmin’_ and you should be taken to the phpmyadmin home page:   
-[/resources/phpmyadmin/image1.jpg]
+[[/resources/phpmyadmin/image4.jpg]]
 
 
 
