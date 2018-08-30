@@ -123,7 +123,7 @@ phpunit --version
 18. Now we’ll install NodeJS (version 8) and npm – as they are a requirement for having a frontend developed with React – or for running a Node backend (instead of PHP);
 ```
 sudo apt-get install curl python-software-properties
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -sudo apt-get install nodejs
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -sudo apt-get install -y nodejs
 ```
 Now check that NodeJS version 8, and npm have been installed:
 ```
