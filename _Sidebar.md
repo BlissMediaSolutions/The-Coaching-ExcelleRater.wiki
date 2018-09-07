@@ -45,3 +45,4 @@
    * [[Installing PHPMyAdmin on a LAMP Stack]]
    * [[Configuring Apache for a React front-end]]
    * [[Unit Testing]]
+   * [[Building the frontend & Deploying the site]]
