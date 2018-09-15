@@ -59,7 +59,6 @@ The supervisor liaison is once again the team leader, and is responsible for con
 * In charge of ensuring standards and best practices are met and followed, respectively, during the development process.
 
 **Testing**
-
 * Making sure team members are adequately testing their code
 * Raising a discussion if the integration of new code does not run smoothly with the existing platform
 * Encouraging testing within the team and compile results
