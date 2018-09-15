@@ -57,12 +57,12 @@ List is used as:
 `Format: ![Alt Text](url)`
 
 * Quoting code is put inside a quotation table
-`
+
 ```
 function ();
 ```
-`
-● Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
+
+* Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
 First Header | Second Header
 ------------ | -------------
 Content from cell 1 | Content from cell 2
@@ -73,7 +73,7 @@ Content in the first column | Content in the second column
 • Coding files shall be organized in folders in this structure \trunk\
 • Management/Administration related files are kept within the GitHub Wiki page section (for publicity) and in Google Drive (for team exchanging and editing).
 14
-• Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
+• &npsp Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
 Document Tree
 The following document tree describes the Git structure. Additional folders may be added at the discretion of team members after consulting with the Git champion.
 a. Coding document
