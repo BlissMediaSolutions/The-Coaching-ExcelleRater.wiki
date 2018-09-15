@@ -4,7 +4,6 @@ The following list contains currently identified Roles:
 
 #### 1.1.1 Meeting Roles
 **Chair**
-
 Held by the Team Leader, and is responsible for running the meeting, introducing the agenda to all those present for the meeting, as well as introducing those that will be presenting each item on the agenda.
 
 **Scribe**
