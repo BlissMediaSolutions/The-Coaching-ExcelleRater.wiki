@@ -28,25 +28,39 @@ List is used as:
 
 `* *Item 2`
 
-`   *  Item 2a`
+`*  Item 2a`
 
-`   *  Item 2b`
+`*  Item 2b`
 
-b. Ordered
-1. Item 1
-1. Item 2
-1. Item 2a
-1. Item 2b
-● In each section, headers are written as follow:
-# Used for <h1> tag
-## Used for <h2> tag
-##### Used for <h4> tag
-● All attached images are taken from the Git folders:
-![Logo](/images/logo.png)
-Format: ![Alt Text](url)
-● Quoting code is put inside a quotation table
+* b. Ordered
+
+`1. Item 1`
+
+`1. Item 2`
+
+`1. Item 2a`
+
+`1. Item 2b`
+
+* In each section, headers are written as follow:
+
+`# Used for <h1> tag`
+
+`## Used for <h2> tag`
+
+`##### Used for <h4> tag`
+
+* All attached images are taken from the Git folders:
+
+`![Logo](/images/logo.png)`
+
+`Format: ![Alt Text](url)`
+
+* Quoting code is put inside a quotation table
+```
 ```
 function ();
+```
 ```
 ● Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
 First Header | Second Header
