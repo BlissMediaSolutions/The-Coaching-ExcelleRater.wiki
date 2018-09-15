@@ -198,6 +198,7 @@ Practices will be used as the basis for quality control in this project. They sh
 All the team members will contribute the work through Git including editing and updating the code and documentation
 
 All the coding files and management/administration related files are stored in GitHub and Wiki Repository via the following clone links:
+
 https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.git
 
 https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.wiki.git
