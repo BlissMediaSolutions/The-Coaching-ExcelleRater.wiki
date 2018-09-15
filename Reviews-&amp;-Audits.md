@@ -27,14 +27,14 @@ Reviews are held during all phases of the project’s life-cycle.
 
 Code quality is to be ensured through regular reviews as listed below. In the event that code is found to be unsatisfactory the results will be communicated to the relevant team member and raised as an Issue.
 
-1.1 Peer review: Code commits shall be reviewed by a peer developer, assigned in the team meeting or by everyone in the team who has the assigned part of coding.
+**1.1 Peer review:** Code commits shall be reviewed by a peer developer, assigned in the team meeting or by everyone in the team who has the assigned part of coding.
 
 * Coding Standard
 * Task Completion
 * Verified against initial specifications, from each stage’s detail design; and basing on the sprints.
 * Agreement upon any changes to specifications
 
-1.2 Client review: Every week, all working process showed to client for giving feedback and review. By the end of the project, a working web application with all working branches with be sent to the client for testing purpose against the following validate task completion (The method of transfer will not require meeting with the client face to face and is distinctly different from client meetings.)
+**1.2 Client review:** Every week, all working process showed to client for giving feedback and review. By the end of the project, a working web application with all working branches with be sent to the client for testing purpose against the following validate task completion (The method of transfer will not require meeting with the client face to face and is distinctly different from client meetings.)
 
 **2. Meeting**
 
