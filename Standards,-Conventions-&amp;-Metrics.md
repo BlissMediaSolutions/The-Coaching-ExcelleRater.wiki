@@ -19,13 +19,14 @@ The following language-specific standards are used.
 
 #### 3.2.2 Documentation Formatting Standard
 * Where possible, all text documents will be written in Markdown format in GitHub Wiki page.
-* `[[Header]]` is used for defining the link to the header of each section
+* `[[Header]]` is used for defining the link to the header of each section.
+
 List is used as:
-a. Unordered
-* *Item 1
-* *Item 2
-* Item 2a
-* Item 2b
+* a. Unordered
+`* *Item 1`
+`* *Item 2`
+`* Item 2a`
+`* Item 2b`
 b. Ordered
 1. Item 1
 1. Item 2
