@@ -1,0 +1,85 @@
+## 3. Standards, practices, conventions and metrics
+### 3.1 Purpose
+This section covers the standards utilized in the project for ensuring the software quality in satisfying its libraries, applications, documents. In addition, they also serve as the development guidelines throughout the projects.
+
+This section also includes practices that the development team shall adhere to, and will be assessed against.
+
+These standards and practices are the basis to ensure and measure quality of the project’s deliverables. The detailed procedure for assessment against the standards and practices can be found in the Reviews and Audits section.
+
+All documentation (including the full Git repository) will be available for the client upon completion of the project for any future usage.
+
+### 3.2 Standards
+The following standards will be used as the basis for quality control in this project. They shall be adhered to closely throughout the software life cycle. Standards will be reviewed to ensure that they are being met.
+
+#### 3.2.1 Coding Standard
+The following language-specific standards are used.
+* PHP7, AJAX/JSON and SQL standards.
+* RedBean ORM framework
+* ReactJS and SCSS coding standards.
+
+#### 3.2.2 Documentation Formatting Standard
+* Where possible, all text documents will be written in Markdown format in GitHub Wiki page.
+* `[[Header]]` is used for defining the link to the header of each section
+List is used as:
+a. Unordered
+* *Item 1
+* *Item 2
+* Item 2a
+* Item 2b
+b. Ordered
+1. Item 1
+1. Item 2
+1. Item 2a
+1. Item 2b
+● In each section, headers are written as follow:
+# Used for <h1> tag
+## Used for <h2> tag
+##### Used for <h4> tag
+● All attached images are taken from the Git folders:
+![Logo](/images/logo.png)
+Format: ![Alt Text](url)
+● Quoting code is put inside a quotation table
+```
+function ();
+```
+● Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
+5.2.3 Filename/Location standards
+• All file and folder names will be lowercase with the exception of the design folder where uppercase characters are allowed for differentiation.
+• There shall be no whitespace (spaces) in filenames. Instead, hyphens “-“ is used for connecting multiple words.
+• Coding files shall be organized in folders in this structure \trunk\
+• Management/Administration related files are kept within the GitHub Wiki page section (for publicity) and in Google Drive (for team exchanging and editing).
+14
+• Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
+Document Tree
+The following document tree describes the Git structure. Additional folders may be added at the discretion of team members after consulting with the Git champion.
+a. Coding document
+repo
+\trunk
+Design
+pic1.png
+pic2.png
+pic3.png
+config
+php
+file1.php
+file2.php
+public
+scripts
+file1.js
+file2.js
+sql
+file1.sql
+src
+README.md
+LICENSE
+package-lock.json
+package.json
+yarn.lock
+b. Management/Administration related files for publicity
+GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.wiki.git
+5.2.4 GitHub standards
+All Commits to the Git are required to have a corresponding message, which follows the following standard: 
