@@ -3,7 +3,7 @@
 The following list contains currently identified Roles:
 
 #### 1.1.1 Meeting Roles
-**Chair**
+**Chair** 
 Held by the Team Leader, and is responsible for running the meeting, introducing the agenda to all those present for the meeting, as well as introducing those that will be presenting each item on the agenda.
 Scribe
 Is responsible for taking meeting minutes as well as putting those meeting minutes onto the google drive, to allow all members of the team to view it.
