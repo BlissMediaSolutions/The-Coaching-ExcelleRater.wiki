@@ -65,35 +65,40 @@ function ();
 * Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
 ```
 First Header | Second Header
-`------------ | ------------- `
-
+------------ | ------------- 
 ```
 
 Content from cell 1 | Content from cell 2
+
 Content in the first column | Content in the second column
-5.2.3 Filename/Location standards
-• All file and folder names will be lowercase with the exception of the design folder where uppercase characters are allowed for differentiation.
-• There shall be no whitespace (spaces) in filenames. Instead, hyphens “-“ is used for connecting multiple words.
-• Coding files shall be organized in folders in this structure \trunk\
-• Management/Administration related files are kept within the GitHub Wiki page section (for publicity) and in Google Drive (for team exchanging and editing).
-• Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
-Document Tree
+
+#### 3.2.3 Filename/Location standards
+* All file and folder names will be lowercase with the exception of the design folder where uppercase characters are allowed for differentiation.
+* There shall be no whitespace (spaces) in filenames. Instead, hyphens “-“ is used for connecting multiple words.
+* Coding files shall be organized in folders in this structure \trunk\
+* Management/Administration related files are kept within the GitHub Wiki page section (for publicity) and in Google Drive (for team exchanging and editing).
+* Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
+
+**Document Tree**
+
 The following document tree describes the Git structure. Additional folders may be added at the discretion of team members after consulting with the Git champion.
-a. Coding document
+
+**a. Coding document**
+```
 repo
 \trunk
-Design
-pic1.png
-pic2.png
-pic3.png
+      Design
+           pic1.png
+           pic2.png
+           pic3.png
 config
 php
-file1.php
-file2.php
+          file1.php
+          file2.php
 public
 scripts
-file1.js
-file2.js
+          file1.js
+          file2.js
 sql
 file1.sql
 src
@@ -102,7 +107,9 @@ LICENSE
 package-lock.json
 package.json
 yarn.lock
-b. Management/Administration related files for publicity
+```
+**b. Management/Administration related files for publicity**
 GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.wiki.git
-5.2.4 GitHub standards
+
+#### 3.2.4 GitHub standards
 All Commits to the Git are required to have a corresponding message, which follows the following standard: 
