@@ -6,7 +6,7 @@ The team will also perform some usability/function testing on the prototype prio
 Once the team has made their best effort to break the program, handled all exceptions, provided usable error messages and are satisfied with the release, it is to be given to the client for feedback.
 The release should be accompanied with feedback sheets for the client to complete and return to the team so that issues can be repeated, and ultimately, resolved. The client will also be expected to provide an acceptable performance level for the metrics used. For example what is the acceptable processing time; 1 minute or 1 hour?
 
-### 7.1 Requirement
+### 5.1 Requirement
 The overall goal of the team is to satisfy the clients needs when building the software. Therefore, strong consultation with them will result in a product that works, is usable and maintainable. The requirements outlined in SRS shall be verified and validated by the client to ensure the product is suitable for deployment and use.
 
 On the front end, one of the requirements the front end section discussed as a quality assurance measurement for the client was screenshot testing using a software called jest, this would involve an automated software (jest) taking a screenshot at the time a feature is code complete and then each push that section is screenshot tested against the current version and if there is a change that was not expected the test fails. The idea in the long run could have been to implement this with git hooks so that the front end has to pass the tests before been able to push to git.
@@ -23,7 +23,7 @@ The other use case would be the coach, to test against this we would need to hav
 
 These use cases would have some overlap in testing as far as user experience testing and accessibility testing, so some overlap can be used to have the tests more efficient.
 
-### 7.3 Installation and User Documentation Generation
+### 5.3 Installation and User Documentation Generation
 The releases will be an in the form of a web application that will be provided to the client. This would require no setup and would run on all modern browsers as it was developed for.
 
 The client will also be supplied with a comprehensive user document that details the Coaching Excellerator and should have some examples of how to use it, potentially this could link to a video we might make in the final week. The client will also be supplied documentation of the code and the design documents. This is to assist with maintainability and use for future projects.
