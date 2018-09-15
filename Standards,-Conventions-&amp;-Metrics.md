@@ -23,13 +23,14 @@ The following language-specific standards are used.
 
 List is used as:
 * a. Unordered
+
 `* *Item 1`
 
 `* *Item 2`
 
-`* Item 2a`
+`*     Item 2a`
 
-`* Item 2b`
+`*     Item 2b`
 
 b. Ordered
 1. Item 1
