@@ -5,7 +5,7 @@ The following list contains currently identified Roles:
 #### 1.1.1 Meeting Roles
 **Chair** 
 Held by the Team Leader, and is responsible for running the meeting, introducing the agenda to all those present for the meeting, as well as introducing those that will be presenting each item on the agenda.
-Scribe
+**Scribe**
 Is responsible for taking meeting minutes as well as putting those meeting minutes onto the google drive, to allow all members of the team to view it.
 3.1.2 Champion Roles
 Champion is a role that directly responsible for ensuring the quality of a particular area assigned to them, as well as the compliance of standards and procedures of their sections of the project.
