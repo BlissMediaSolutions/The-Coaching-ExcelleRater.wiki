@@ -101,4 +101,4 @@ yarn.lock
 b. Management/Administration related files for publicity
 GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.wiki.git
 5.2.4 GitHub standards
-&npspAll Commits to the Git are required to have a corresponding message, which follows the following standard: 
+All Commits to the                                    Git are required to have a corresponding message, which follows the following standard: 
