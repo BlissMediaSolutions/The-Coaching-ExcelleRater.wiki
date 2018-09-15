@@ -38,10 +38,10 @@ Code quality is to be ensured through regular reviews as listed below. In the ev
 
 **2. Meeting**
 
-**Meeting quality will primarily be maintained through audits of the correct process, but all meeting related documents will also be reviewed for quality.**
-**Meeting minutes will be reviewed following every week. This is done alongside the formal acceptance of minutes at the conclusion of each meeting.**
-**Agenda will be accepted prior to each meeting and formally reviewed prior to the following meeting.**
-**Any documents found to be unsatisfactory will have results communicated to the team and raised as an Issue.**
+* Meeting quality will primarily be maintained through audits of the correct process, but all meeting related documents will also be reviewed for quality.**
+* Meeting minutes will be reviewed following every week. This is done alongside the formal acceptance of minutes at the conclusion of each meeting.**
+* Agenda will be accepted prior to each meeting and formally reviewed prior to the following meeting.**
+* Any documents found to be unsatisfactory will have results communicated to the team and raised as an Issue.**
 
 **3. Management Document**
 
