@@ -8,7 +8,7 @@ A Software Requirements Specification will be developed to describe the behaviou
 
 Copies of the SRS can be found with the Project Supervisor, or on the Projects Wiki attached to the Git Repository on Github.
 
-####2.1.3 Project Plan
+#### 2.1.3 Project Plan
 The Project Plan document is to guide the building of the product. It will include a brief description of the project and why it should be built, what needs to be done to build the software and a timeline for when modules should be complete.
 The Project Plan explains our decisions in choosing different programming languages, frameworks, operating environments and platform choice, but all this is summarized as follows:
 * A Web based / SaaS platform was chosen over a client-server model, as it would allow users access to the platform regardless of the Operating System on their device.
@@ -23,9 +23,9 @@ The plan includes the schedule of the development of the platform, comprised of 
 
 **Iteration 1 <Database Set Up, Login, and Home Page>**
 1. Development environment must be set up for team members.
-* a) Setup NeCTAR instance for Production/Live Server.
-* b) Produce instructions for Team Members setting up LAMP Stack VM
-* c) All Team Members creating a LAMP Stack VM on their machines
+ a) Setup NeCTAR instance for Production/Live Server.
+ b) Produce instructions for Team Members setting up LAMP Stack VM
+ c) All Team Members creating a LAMP Stack VM on their machines
 
 2. Database Design and Creation
 a) ERD Diagram & schema design.
