@@ -72,8 +72,7 @@ Content in the first column | Content in the second column
 • There shall be no whitespace (spaces) in filenames. Instead, hyphens “-“ is used for connecting multiple words.
 • Coding files shall be organized in folders in this structure \trunk\
 • Management/Administration related files are kept within the GitHub Wiki page section (for publicity) and in Google Drive (for team exchanging and editing).
-14
-• &npsp Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
+• Multiple related files with similar content such as the meeting minutes are to be stored within an appropriately named encapsulating folder in Google Drive.
 Document Tree
 The following document tree describes the Git structure. Additional folders may be added at the discretion of team members after consulting with the Git champion.
 a. Coding document
@@ -102,4 +101,4 @@ yarn.lock
 b. Management/Administration related files for publicity
 GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.wiki.git
 5.2.4 GitHub standards
-All Commits to the Git are required to have a corresponding message, which follows the following standard: 
+&npsp All Commits to the Git are required to have a corresponding message, which follows the following standard: 
