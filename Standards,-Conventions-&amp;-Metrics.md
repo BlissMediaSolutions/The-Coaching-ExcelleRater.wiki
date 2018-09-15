@@ -113,6 +113,8 @@ GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions
 
 #### 3.2.4 GitHub standards
 All Commits to the Git are required to have a corresponding message, which follows the following standard: 
+
+**Branches**
 [[/resources/git-branches.png]]
 The master branch should be accepted as the completed product branch. A separate branch should be used for the development of the software, only being pulled into the master when the software is in a completed, shippable state. All new branches should be made from the “develop” branch, where new tasks can be attempted and implemented.
 
@@ -121,3 +123,19 @@ _Suggestion_: When experimenting with new system/features, it is good practice t
 Branch names should be easy to read, easy to type and easily identifiable. Lowercase should be exclusively used to make switching between branches easier, and hyphens should be used to split words. To make branches more identifiable, they should be tied to a “story type” as well as contain 2 to 3 words to describe the branch. A story type essentially labels each branch as being for either a feature, a bug, testing, etc.
 
 Template: _**{story type}-{2 to 3 word description}**_
+
+Story Types;
+* Feature - ft
+* Bug - bg
+* Testing - ts
+* Maintenance - mt
+
+Examples;
+* ft-sales-page
+* bg-product-php-class
+* ts-angular-function
+
+**Merging**
+Once a feature, bug fix, etc. is complete we can request the branch be pulled into the development branch. Instead of approving the merge ourselves, merge requests should be handled by another developer. Merge requests should be announced in the slack channel, and developers should always be looking out for merge requests to close.
+
+When closing a merge requests, it is your job to review the branch being committed to ensure that quality code is being merged. An in depth review of the code is not necessary, just a general overview to ensure coding conventions, file structure, etc. have been followed and consistently.
