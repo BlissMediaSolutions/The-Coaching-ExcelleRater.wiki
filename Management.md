@@ -38,23 +38,28 @@ The supervisor liaison is once again the team leader, and is responsible for con
 
 ### 1.2 Tasks and Responsibilities
 #### 1.2.1 General Team Member Responsibilities
-● If a team member is selected for a task they will complete the task by the allocated time. If unable to complete task in time, member is to raise an issue prior to deadline with the team leader.
-● It is the responsibility of each team member to ensure they communicate regularly with the team
-● Team members are responsible for the logging of their own time sheets / work logs.
-● Members are to actively partake in group discussion and provide input to the product and the process.
-● All team members should try to make it to meetings, if unable to, send advance notice.
-3.2.2 Champions
-Team Leader
-● Responsible for the running of weekly team meetings, i.e. Presenting the agenda, and allowing each person to present their respective section of the agenda.
-● In charge of checking in with team members, to view their progress and remind them of any upcoming deadlines that concern them.
-● Responsible for being a point of contact for issues/resolution.
-● Responsible for liaising with supervisor and client
-Code
-● Responsible for quality control of code artifacts.
-● Responsible for tracking code progress
-● In charge of ensuring appropriate workload is assigned for each developer.
-● In charge of ensuring standards and best practices are met and followed, respectively, during the development process.
-Testing
-● Making sure team members are adequately testing their code
-● Raising a discussion if the integration of new code does not run smoothly with the existing platform
-● Encouraging testing within the team and compile results
+* If a team member is selected for a task they will complete the task by the allocated time. If unable to complete task in time, member is to raise an issue prior to deadline with the team leader.
+* It is the responsibility of each team member to ensure they communicate regularly with the team
+* Team members are responsible for the logging of their own time sheets / work logs.
+* Members are to actively partake in group discussion and provide input to the product and the process.
+* All team members should try to make it to meetings, if unable to, send advance notice.
+
+#### 1.2.2 Champions
+**Team Leader**
+* Responsible for the running of weekly team meetings, i.e. Presenting the agenda, and allowing each person to present their respective section of the agenda.
+* In charge of checking in with team members, to view their progress and remind them of any upcoming deadlines that concern them.
+* Responsible for being a point of contact for issues/resolution.
+* Responsible for liaising with supervisor and client
+
+**Code**
+
+* Responsible for quality control of code artifacts.
+* Responsible for tracking code progress
+* In charge of ensuring appropriate workload is assigned for each developer.
+* In charge of ensuring standards and best practices are met and followed, respectively, during the development process.
+
+**Testing**
+
+* Making sure team members are adequately testing their code
+* Raising a discussion if the integration of new code does not run smoothly with the existing platform
+* Encouraging testing within the team and compile results
