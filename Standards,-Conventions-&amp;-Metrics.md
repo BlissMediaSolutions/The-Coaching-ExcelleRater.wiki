@@ -113,4 +113,4 @@ GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions
 
 #### 3.2.4 GitHub standards
 All Commits to the Git are required to have a corresponding message, which follows the following standard: 
-[[/resources/sqap/branches-sqap.png]]
+[[/resources/git-branches.png]]
