@@ -40,7 +40,7 @@ The plan includes the schedule of the development of the platform, comprised of 
 
 5. Design of Home & Login Pages, Video Player & Wireframes
 
-**Iteration 2 & 3 <Create Coaching Video Workflow>**
+**Iteration 2 & 3 Create Coaching Video Workflow**
 1. Create Coaching Video Workflow
 *  Coaches allocate multiple players who will undertake the workflow
 *  Coaches can search & add multiple videos to the workflow
