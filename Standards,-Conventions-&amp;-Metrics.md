@@ -114,3 +114,10 @@ GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions
 #### 3.2.4 GitHub standards
 All Commits to the Git are required to have a corresponding message, which follows the following standard: 
 [[/resources/git-branches.png]]
+The master branch should be accepted as the completed product branch. A separate branch should be used for the development of the software, only being pulled into the master when the software is in a completed, shippable state. All new branches should be made from the “develop” branch, where new tasks can be attempted and implemented.
+
+_Suggestion_: When experimenting with new system/features, it is good practice to create another branch leading from the respective “topic” branch. This is a much more structured method of implementing possible ideas and makes reverting to old code a much cleaner process if need be.
+
+Branch names should be easy to read, easy to type and easily identifiable. Lowercase should be exclusively used to make switching between branches easier, and hyphens should be used to split words. To make branches more identifiable, they should be tied to a “story type” as well as contain 2 to 3 words to describe the branch. A story type essentially labels each branch as being for either a feature, a bug, testing, etc.
+
+Template: _**{story type}-{2 to 3 word description}**_
