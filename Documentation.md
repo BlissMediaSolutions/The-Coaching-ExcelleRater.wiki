@@ -39,34 +39,35 @@ The plan includes the schedule of the development of the platform, comprised of 
 * a) Landing page of The Coaching Excellerator
 
 5. Design of Home & Login Pages, Video Player & Wireframes
+
 **Iteration 2 & 3 <Create Coaching Video Workflow>**
 1. Create Coaching Video Workflow
-* a) Coaches allocate multiple players who will undertake the workflow
-* b) Coaches can search & add multiple videos to the workflow
-* c) Coach can add a timestamp for stopping, for each video
-* d) Coach selects whether each video will fade to black, blackout, or show frame at timestamp
-* e) Coach can select an area on screen & assign a score to it (3,2,1) - for each video.
-* f) Coach can give a reasoning to explain why the 3 point score would be best play, for each video.
-* g) Coach can define what speed each individual video in the workflow will be played at.
+*  Coaches allocate multiple players who will undertake the workflow
+*  Coaches can search & add multiple videos to the workflow
+*  Coach can add a timestamp for stopping, for each video
+*  Coach selects whether each video will fade to black, blackout, or show frame at timestamp
+*  Coach can select an area on screen & assign a score to it (3,2,1) - for each video.
+*  Coach can give a reasoning to explain why the 3 point score would be best play, for each video.
+*  Coach can define what speed each individual video in the workflow will be played at.
 
 2. Coach can save & publish the workflow
 
 **Iteration 4 <Create Player/User Video Workflow>**
 1. Create Player/User Video Workflow
-* a) User selects a workflow assigned to them (they may have multiple workflows assigned)
-* * i. Workflow will consist of multiple videos
-* * ii. Each video plays at default 1.5x rate - or rate defined by Coach during workflow creation.
-* * iii. Video either fades to black, blacks out, or stays on screen - as defined by coach during workflow creation.
-* * iv. Video stops at time point defined by coach, or plays thru to end.
-* * v. The coaches question in relation to the video is displayed on screen
-* * vi. The user selects/clicks 3 places on the video to define the next play move. Click positions & point allocation (based on positions marked) are recorded.
+*  User selects a workflow assigned to them (they may have multiple workflows assigned)
+* *  Workflow will consist of multiple videos
+* *  Each video plays at default 1.5x rate - or rate defined by Coach during workflow creation.
+* *  Video either fades to black, blacks out, or stays on screen - as defined by coach during workflow creation.
+* *  Video stops at time point defined by coach, or plays thru to end.
+* *  The coaches question in relation to the video is displayed on screen
+* *  The user selects/clicks 3 places on the video to define the next play move. Click positions & point allocation (based on positions marked) are recorded.
 
 2. At the end of the workflow, Player is displayed analytics data of how many points they got on workflow (i.e: 6 out of 10), and a listing is given to show how many points were scored on each video.
 
 **Iteration 5 <Video Upload Page>**
 1. Upload Video Page
-* a) Be able to upload a video and have it stored on the Server.
-* b) Categorize the video (for searching)
+*  Be able to upload a video and have it stored on the Server.
+*  Categorize the video (for searching)
 
 2. Choose to upload as public or private
 
