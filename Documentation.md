@@ -55,7 +55,7 @@ The plan includes the schedule of the development of the platform, comprised of 
 **Iteration 4 <Create Player/User Video Workflow>**
 1. Create Player/User Video Workflow
 *  User selects a workflow assigned to them (they may have multiple workflows assigned)
-* [[ Workflow will consist of multiple videos]]
+* * Workflow will consist of multiple videos
 * *  Each video plays at default 1.5x rate - or rate defined by Coach during workflow creation.
 * *  Video either fades to black, blacks out, or stays on screen - as defined by coach during workflow creation.
 * *  Video stops at time point defined by coach, or plays thru to end.
