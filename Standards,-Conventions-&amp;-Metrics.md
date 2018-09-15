@@ -57,11 +57,11 @@ List is used as:
 `Format: ![Alt Text](url)`
 
 * Quoting code is put inside a quotation table
-```
+`
 ```
 function ();
 ```
-```
+`
 ● Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
 First Header | Second Header
 ------------ | -------------
