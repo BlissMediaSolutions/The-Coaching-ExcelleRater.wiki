@@ -210,14 +210,14 @@ Good commit messages provide a summary of the changes. A commit message should e
 #### 3.3.5 Coding practices
 **General guidelines**
 
-All the codes must be strictly followed PHP, JSON and React coding standards as stated in section 5.2.1; and be tested in Firefox Quantum 59.0.1 and Google Chrome 64.0.2282.
-The code should have comment/ note comes up with to help all the team members understanding easily.
-Keep the code simple, avoid using unnecessary “clever” code.
-All source files must use the standard header template.
-Public properties are acceptable; however, default setters are discouraged, and guards should be used in writing setters.
-Once a week meeting occurs, it is required to report progress/difficulties in development, could be conducted after weekly team meeting. The aim is to ensure problems are known early and progress are understood by the whole team.
-Development must be in-line with architectural design, in order to ensure transparency in code.
-In some situations which need a specific setting for running or debugging coding, an instruction document should be provided.
+* All the codes must be strictly followed PHP, JSON and React coding standards as stated in section 5.2.1; and be tested in Firefox Quantum 59.0.1 and Google Chrome 64.0.2282.
+* The code should have comment/ note comes up with to help all the team members understanding easily.
+* Keep the code simple, avoid using unnecessary “clever” code.
+* All source files must use the standard header template.
+* Public properties are acceptable; however, default setters are discouraged, and guards should be used in writing setters.
+* Once a week meeting occurs, it is required to report progress/difficulties in development, could be conducted after weekly team meeting. The aim is to ensure problems are known early and progress are understood by the whole team.
+* Development must be in-line with architectural design, in order to ensure transparency in code.
+* In some situations which need a specific setting for running or debugging coding, an instruction document should be provided.
 
 **Guidelines on Project Structure**
 
