@@ -4,6 +4,7 @@ The following list contains currently identified Roles:
 
 #### 1.1.1 Meeting Roles
 **Chair**
+
 Held by the Team Leader, and is responsible for running the meeting, introducing the agenda to all those present for the meeting, as well as introducing those that will be presenting each item on the agenda.
 
 **Scribe**
@@ -12,8 +13,10 @@ Is responsible for taking meeting minutes as well as putting those meeting minut
 
 #### 1.1.2 Champion Roles
 Champion is a role that directly responsible for ensuring the quality of a particular area assigned to them, as well as the compliance of standards and procedures of their sections of the project.
+
 **Team Leader:**
-Is responsible for managing the team to ensure the project can get along smoothly. They are responsible for being the client/project supervisor liaison, compiling the agenda for meetings, checking up on the progress of team members, as well as checking in on team members to ensure they are completing their w
+
+Is responsible for managing the team to ensure the project can get along smoothly. They are responsible for being the client/project supervisor liaison, compiling the agenda for meetings, checking up on the progress of team members, as well as checking in on team members to ensure they are completing their works.
 **The Code Champion:**
 As this project is a web platform, we have divided the team into two smaller teams, with one working on the front-end of the platform and one on the backend. From this, one member from each team is elected to review the quality of the code being produced on each end, to make sure it is following the standards and format as outlined in the project plan.
 Testing Champion:
