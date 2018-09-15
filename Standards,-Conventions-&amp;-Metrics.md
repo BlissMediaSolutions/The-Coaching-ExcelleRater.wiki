@@ -63,8 +63,10 @@ function ();
 ```
 
 * Table is created by assembling a list of words and dividing them with hyphens “-“ for the first row only and each column us separated with “|”:
+
 First Header | Second Header
------------- | -------------
+`------------ | ------------- `
+
 Content from cell 1 | Content from cell 2
 Content in the first column | Content in the second column
 5.2.3 Filename/Location standards
@@ -101,4 +103,4 @@ yarn.lock
 b. Management/Administration related files for publicity
 GitHub Wiki Page, following by clone link https://github.com/BlissMediaSolutions/The-Coaching-ExcelleRater.wiki.git
 5.2.4 GitHub standards
-All Commits to the                                    Git are required to have a corresponding message, which follows the following standard: 
+All Commits to the Git are required to have a corresponding message, which follows the following standard: 
