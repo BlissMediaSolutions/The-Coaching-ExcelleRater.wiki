@@ -36,6 +36,7 @@ The client liaison is also the team leader, and is responsible for contacting th
 
 The supervisor liaison is once again the team leader, and is responsible for contacting the project supervisor regarding any pressing team issues, as well as any changes to the team.
 
+
 ### 1.2 Tasks and Responsibilities
 #### 1.2.1 General Team Member Responsibilities
 * If a team member is selected for a task they will complete the task by the allocated time. If unable to complete task in time, member is to raise an issue prior to deadline with the team leader.
@@ -52,7 +53,6 @@ The supervisor liaison is once again the team leader, and is responsible for con
 * Responsible for liaising with supervisor and client
 
 **Code**
-
 * Responsible for quality control of code artifacts.
 * Responsible for tracking code progress
 * In charge of ensuring appropriate workload is assigned for each developer.
