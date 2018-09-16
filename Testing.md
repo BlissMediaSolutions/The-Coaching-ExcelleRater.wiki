@@ -14,7 +14,7 @@ On the front end, one of the requirements the front end section discussed as a q
 Another thing that is required if the product is required is user testing. This would involve getting the target demographic into a test environment to use our software and give feedback on the user experience (UX testing)
 On the back end one of the requirements and things implemented if this software was to be large scale would be unit tests to keep the code clean and avoid unforeseen bugs
 
-### 7.2 Use Case Generation
+### 5.2 Use Case Generation
 Use cases shall be validated and verified by the client with the assistance of the testing team. Sample outputs from the client will allow a basic understanding for the team, but ultimately the client will be responsible for communication specific uses of the software to ensure the team can adapt it to suit.
 
 The use case for this software to test against would be (in the ideal world) according to Chris and Clare would be to be used by the AFL football team. We would have to test that the players are able to successfully complete quizzes and see their results in an intuitive, efficient and effective manner.
