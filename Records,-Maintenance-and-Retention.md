@@ -9,3 +9,4 @@ Google Drive has the following folder structure implemented, as represented in t
 
 Our Wiki which is attached to our repository on GitHub, and contains copies of the Project Plan, SRS, this SQAP document and instructions to assist with developing, is contained within this wiki structure:
 [[/resources/git-structure.PNG]]
+[[/resources/Lamp/linux.jpg]]
