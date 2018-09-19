@@ -34,5 +34,7 @@ If remote Skype meetings are deemed to be necessary, then all team members will 
 * The agile methodology deals with Sprints, where the completion of a Sprint also signifies the completion of a milestone:
 
 * * Feature list to try to be completed in Sprint
-* * Incremental development○Testing of features as they’re being developed
-* * Daily Standup meetings○User / Client feedback at end of Sprint, which helps develop the feature list for the next sprint.
+* * Incremental development
+* * Testing of features as they’re being developed
+* * Daily Standup meetings
+* * User / Client feedback at end of Sprint, which helps develop the feature list for the next sprint.
