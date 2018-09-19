@@ -28,6 +28,8 @@ In the following sectionseach of these categories hastheir major risksidentified
 | 2 | Lack of enough skill: database | Low | Low | Following a checklist for every step. Each member need to do the research to get at least familiar with database.|Give other member some sections to cover if work becomes overloaded.|
 
 ### 9.5  Risks with respect to the client
+|  **Rank** | **Name / description** | **Occurrence Probability (H/M/L)** | **Severity (H/M/L)** | **Mitigation Strategy** | **Contingency** |
+| --- | --- | --- | --- | --- | --- |
 | 1 | The client changes his mind from creating a webpage into a mobile application| Low | Medium| Validation and Verification after change is completed.| If it easy to change. Some members will handle this requirement with the adjustment on the time.|
 | 2 | Impossible requirement| Medium | Low | NA | Give evidence showing the client that his idea is impossible for the whole team. Having a conversation with the client to create another idea which makes it possible.|
 | 2 | The client does not know what they actual requirement.| Medium | Medium | NA | Giving the suggestion ideas which specify/ clarify the requirement.|
