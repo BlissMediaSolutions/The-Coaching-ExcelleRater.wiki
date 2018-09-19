@@ -6,7 +6,7 @@ All documentation will be initially created andstored within a shared google dri
 
 Google Drive has the following folder structure implemented, as represented in the image below:
 
-[[/resources/ggdrive-structure.png]]
+[[/resources/ggdrive-branches.png]]
 
 Our Wiki which is attached to our repository on GitHub, and contains copies of the Project Plan, SRS, this SQAP document and instructions to assist with developing, is contained within this wiki structure:
 
