@@ -38,3 +38,4 @@ If remote Skype meetings are deemed to be necessary, then all team members will 
 * * Testing of features as they’re being developed
 * * Daily Standup meetings
 * * User / Client feedback at end of Sprint, which helps develop the feature list for the next sprint.
+[[/resources/scrum-methodology.png]]
