@@ -37,9 +37,9 @@ It is stressed that the tester must ensure the completion of the task up to a go
 
 #### 6.2.6 Issue Categories
 Categories can be updated to adapt to the project’s development, the following are most up to date:
-Design
-Frontend Development
-Backend Development
-Testing
-Documentation
-Misc
+* Design
+* Frontend Development
+* Backend Development
+* Testing
+* Documentation
+* Misc
