@@ -13,6 +13,21 @@ If you wish to change the team names, sports types, usernames etc, these should 
 3) After pasting the SQL code, click on button marked **_Go_** in the bottom right-hand corner.   
 [[\resources\phpmyadmin-sql-run.jpg]]   
    
--- this will now have setup the basic database --  
+_-- this will now have setup the basic database --_ 
 
-4) 
+4) Run the php script 'addusers'.  To do this, in our web browser we type type the IP Address of our Web Server, followed by '/php/addusers.php', so the web address should appear something like this:   
+`192.168.0.107/php/addusers.php`   
+[[\resources\addusers.jpg]]    
+If the users were successfully added to the database, we should have a JSON style response displayed saying:   
+`{"success":true,"data":"Users added successfully"}`
+    
+_-- this will now have added our users to the database --_
+
+5) Now go back to the phpmyadmin, and within the 'coaching database' ~ you can check your in the coaching database, by if you see the following text across the top of the screen:
+`Server: localhost »Database: coaching`
+When in the coaching database, click on the 'SQL' tab across the top, and copy & paste the sql code contained within the file: `addsqldata.sql`   
+[[\resources\addsqldata.jpg]]
+
+6) Now just click on the button marked **_Go_** in the bottom right-hand corner, and this will insert the data.
+
+_-- this will now have added the list of our videos to the database --_
