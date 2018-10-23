@@ -4,3 +4,10 @@
 * The Unit Tests do not test whether the 'correct' data was returned - only if data is returned when it should be.
 * Further extensive tests for adding data to the database, should be done using 'DbUnit' in conjunction with phpUnit, rather than writing data to our actual database.  Using DbUnit with the RedBean ORM may be problematic.
 ***
+
+The Following instructions assume that your Test Runner is all setup and ready to be run, and that the phpunit folder has been copied to your Virtual Machine;
+1. First connect to your LAMP Stack VM with your favourite SSH client (we’re using PuTTY here)
+[[/resources/phpmyadmin/image1.jpg]]
+   
+2. Once connected via SSH, we need to change folders to where our unit tests are, in the phpunit folder :   
+```cd /var/www/html/phpunit```
