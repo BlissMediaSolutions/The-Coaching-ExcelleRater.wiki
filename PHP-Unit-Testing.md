@@ -9,5 +9,8 @@ The Following instructions assume that your Test Runner is all setup and ready t
 1. First connect to your LAMP Stack VM with your favourite SSH client (we’re using PuTTY here)
 [[/resources/phpmyadmin/image1.jpg]]
    
-2. Once connected via SSH, we need to change folders to where our unit tests are, in the phpunit folder :   
-```cd /var/www/html/phpunit```
+2. Once connected via SSH, we need to change folders to where our unit tests are, which should be the phpunit folder :   
+```cd /var/www/html/phpunit```   
+   
+3. Now just run the 'Test Runner' (assuming the Runner is called 'phpTest') by simply typing:   
+```phpunit phpTest.php```
