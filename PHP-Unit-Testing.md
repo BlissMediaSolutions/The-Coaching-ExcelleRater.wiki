@@ -1,0 +1,7 @@
+**_Notes:_**
+* The Unit Tests which have been created, are limited in scope, and are only designed to test the ORM query used, and that this will return data when it should - and doesn't return data when it shouldn't
+* As Unit Tests were created after the initial PHP script was developed - it was not feasible to test the original PHP script itself (due to design), and some minor modifications needed to be made so that the script was encapsulated within a function, variables were passed to this function (no AJAX passing data), and the function returned 'true' or 'false' instead of a JSON object.
+* The Unit Tests do not test whether the 'correct' data was returned - only if data is returned when it should be.
+* Further extensive tests for adding data to the database, should be done using 'DbUnit', rather than writing data to our actual database.
+
+***
