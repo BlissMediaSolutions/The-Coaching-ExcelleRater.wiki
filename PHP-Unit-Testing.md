@@ -13,4 +13,9 @@ The Following instructions assume that your Test Runner is all setup and ready t
 ```cd /var/www/html/phpunit```   
    
 3. Now just run the 'Test Runner' (assuming the Runner is called 'phpTest') by simply typing:   
-```phpunit phpTest.php```
+```phpunit phpTest.php```   
+[[/resources/phpunit.jpg]]
+   
+If your units tests all completed successfully, then you should see a line of text like this:
+> OK (7 tests, 17 assertions)   
+If any of your unit tests failed, PHPUnit should report the test name, the file name and the approx line number where the error was encountered.
