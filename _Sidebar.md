@@ -28,7 +28,7 @@
    * [[Reviews & Audits]]
    * [[Testing]]
    * [[Problem reporting  and corrective action]]
-   * [[Tools & Methodologies]]
+   * [[Tools and Methodologies]]
    * [[Records, Maintenance and Retention]]
    * [[Risk Management]]
 ***
