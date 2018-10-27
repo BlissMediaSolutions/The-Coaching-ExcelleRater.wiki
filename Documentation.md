@@ -1,4 +1,4 @@
-##2. Documentation
+## 2. Documentation
 ### 2.1 Software Documents
 #### 2.1.1 SQAP
 The SQAP is a plan written before any development that outlines all standard practices and procedures to ensure a quality process therefore help produce a high quality product.
